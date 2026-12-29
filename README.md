@@ -1,4 +1,4 @@
-![ECS iPhone ZeroDay Scanner: Images, Videos, Audio, Documents, Links and Live Ad Testing, with SHA-256 verification, resumable scans and local inspection.](assets/iPhone_ZeroDay_Scanner_Promo.png)
+![ECS iPhone ZeroDay Scanner: Images, Videos, Audio, Documents, Links and Live Ad Testing, with SHA-256 verification, resumable scans and local inspection.](assets/iPhone_ZeroDay_Scanner_Promo.png?v=ca8b0678898a3b3133e0e8448f5712b7744351e7)
 
 # iPhone ZeroDay Scanner
 
