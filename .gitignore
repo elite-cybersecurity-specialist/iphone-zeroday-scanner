@@ -1,0 +1,9 @@
+# Public presentation only. All other root files and directories stay private.
+/*
+!/.gitignore
+!/README.md
+!/assets/
+
+# Only the approved promotional image may be added inside assets.
+/assets/*
+!/assets/iPhone_ZeroDay_Scanner_Promo.png
